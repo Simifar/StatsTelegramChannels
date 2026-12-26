@@ -2,7 +2,7 @@
 .env
 secrets/
 credentials.json
-*.session  # Файлы сессий Telethon
+*.session
 
 # Системные файлы
 __pycache__/
@@ -20,3 +20,10 @@ __pycache__/
 
 # Данные сессий
 .streamlit/
+*.session-journal
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
